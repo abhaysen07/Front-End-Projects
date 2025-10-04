@@ -1,0 +1,60 @@
+/* Style the nav bar */
+nav {
+  background-color: #fffaf0;  /* soft cream */
+  padding: 12px;
+  display: block;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* subtle shadow */
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  font-family: Arial, sans-serif;
+}
+
+/* Style nav links */
+nav a {
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: 500;
+  color: #2f4f4f; /* dark greenish gray */
+  transition: color 0.3s, transform 0.2s;
+}
+
+/* Hover effect */
+nav a:hover {
+  color: #008080;    /* teal hover */
+  transform: scale(1.05);
+}
+
+/* Active/visited link */
+nav a:active {
+  color: #006666;
+}
+
+
+/* Footer styling */
+footer {
+  background-color: #2f4f4f;   /* dark greenish-gray */
+  color: #fffaf0;             /* soft cream text */
+  text-align: center;
+  padding: 20px 10px;
+  margin-top: 40px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+/* Links inside footer (like email) */
+footer a {
+  color: #ffdd57;  /* golden accent for links */
+  text-decoration: none;
+  font-weight: 500;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* Add some spacing between footer paragraphs */
+footer p {
+  margin: 8px 0;
+}
